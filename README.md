@@ -1,5 +1,7 @@
 # Pocket Trader
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 A stock-trading **practice game** with live quotes for **A-shares, Hong Kong and US stocks**.
 
 Start with **USD 2,000** in a multi-currency wallet (USD / HKD / CNY — exchange between them yourself at live FX rates), then practise buying and selling real stocks at real, quasi-real-time prices. All progress is saved locally in your browser/app; a sign-in and cloud-sync interface is reserved for a future version.
